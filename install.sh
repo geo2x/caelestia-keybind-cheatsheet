@@ -106,7 +106,7 @@ echo -e "${GREEN}✓ Files installed to ${INSTALL_DIR}${NC}"
 
 # Add keybind to user config
 echo -e "${YELLOW}[4/5]${NC} Adding keybind to Caelestia config..."
-readonly KEYBIND_LINE="bind = Super, F1, exec, ${INSTALL_DIR}/keybind-cheatsheet.sh"
+readonly KEYBIND_LINE="bind = Super, slash, exec, ${INSTALL_DIR}/keybind-cheatsheet.sh"
 
 if [[ -f "${USER_CONF}" ]]; then
     # Validate config file is writable
@@ -134,16 +134,19 @@ else
     # Create new user config with secure permissions
     mkdir -p "$(dirname "${USER_CONF}")"
     
-    cat > "${USER_CONF}" <<EOF || {
-        echo -e "${RED}Error: Failed to create config file${NC}" >&2
-        exit 1
-    }
+    cat > "${USER_CONF}" <<EOF
 # Caelestia User Configuration
 # Add your custom Hyprland settings here
 
 # Keybind Cheatsheet
 ${KEYBIND_LINE}
 EOF
+    
+    if [[ ! -f "${USER_CONF}" ]]; then
+        echo -e "${RED}Error: Failed to create config file${NC}" >&2
+        exit 1
+    fi
+    
     chmod 644 "${USER_CONF}"
     echo -e "${GREEN}✓ Created ${USER_CONF} with keybind${NC}"
 fi
@@ -165,8 +168,8 @@ echo -e "${BLUE}━━━━━━━━━━━━━━━━━━━━━�
 echo -e "${GREEN}✓ Installation complete!${NC}"
 echo ""
 echo -e "${YELLOW}Usage:${NC}"
-echo -e "  • Press ${RED}Super + F1${NC} to show the keybind cheatsheet"
-echo -e "  • Press ${RED}Escape${NC} or ${RED}Super + F1${NC} again to dismiss"
+echo -e "  • Press ${RED}Super + /${NC} to show the keybind cheatsheet"
+echo -e "  • Press ${RED}Escape${NC} or ${RED}Super + /${NC} again to dismiss"
 echo ""
 echo -e "${YELLOW}Files installed:${NC}"
 echo -e "  • Main script: ${INSTALL_DIR}/keybind-cheatsheet.sh"

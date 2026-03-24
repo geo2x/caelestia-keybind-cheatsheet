@@ -41,12 +41,12 @@ if [[ -n "${SCHEME_FILE}" && -f "${SCHEME_FILE}" ]]; then
     BG=$(jq -r '.colours.base // .colours.surface // "141414"' "${SCHEME_FILE}" 2>/dev/null || echo "141414")
     BG_ALT=$(jq -r '.colours.surfaceContainer // "202020"' "${SCHEME_FILE}" 2>/dev/null || echo "202020")
     FG=$(jq -r '.colours.onSurface // .colours.text // "e3e3e3"' "${SCHEME_FILE}" 2>/dev/null || echo "e3e3e3")
-    PRIMARY=$(jq -r '.colours.error // "e4beb9"' "${SCHEME_FILE}" 2>/dev/null || echo "e4beb9")
-    ACCENT=$(jq -r '.colours.tertiary // "cbc6c5"' "${SCHEME_FILE}" 2>/dev/null || echo "cbc6c5")
-    GOLD=$(jq -r '.colours.yellow // .colours.peach // "f1f1f1"' "${SCHEME_FILE}" 2>/dev/null || echo "f1f1f1")
+    PRIMARY=$(jq -r '.colours.primary // .colours.blue // .colours.lavender // "c6c6c6"' "${SCHEME_FILE}" 2>/dev/null || echo "c6c6c6")
+    ACCENT=$(jq -r '.colours.secondary // .colours.mauve // .colours.pink // "c6c6c6"' "${SCHEME_FILE}" 2>/dev/null || echo "c6c6c6")
+    GOLD=$(jq -r '.colours.tertiary // .colours.yellow // .colours.peach // "cbc6c5"' "${SCHEME_FILE}" 2>/dev/null || echo "cbc6c5")
 else
     BG="141414"; BG_ALT="202020"; FG="e3e3e3"
-    PRIMARY="e4beb9"; ACCENT="cbc6c5"; GOLD="f1f1f1"
+    PRIMARY="c6c6c6"; ACCENT="c6c6c6"; GOLD="cbc6c5"
 fi
 
 # Validate color values (must be valid hex colors)
