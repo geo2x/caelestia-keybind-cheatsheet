@@ -1,0 +1,5 @@
+# ShellCheck configuration for enhanced security
+disable=SC2317  # Unreachable code (trap functions)
+enable=all
+shell=bash
+severity=style

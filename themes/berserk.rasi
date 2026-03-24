@@ -1,0 +1,53 @@
+/*
+ * Berserk Theme for Caelestia Keybind Cheatsheet
+ * Dark, blood-red accents, worn dramatic aesthetic
+ * Dynamically integrates Caelestia's color scheme
+ */
+
+* {
+    /* Colors will be injected from Caelestia scheme */
+    bg: #0a0a0a;
+    bg-alt: #1a1212;
+    fg: #d4c5b9;
+    primary: #8b0000;
+    accent: #cd853f;
+    blood: #4a0000;
+    gold: #b8860b;
+    
+    background-color: transparent;
+    text-color: @fg;
+    font: "DejaVu Serif Bold 11";
+}
+
+window {
+    transparency: "real";
+    background-color: @bg;
+    border: 3px solid;
+    border-color: @primary;
+    border-radius: 8px;
+    width: 750px;
+    padding: 25px;
+    /* Shadow for depth */
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.8);
+}
+
+mainbox {
+    children: [message];
+    spacing: 0;
+}
+
+message {
+    padding: 15px;
+    background-color: @bg-alt;
+    border: 1px solid;
+    border-color: @blood;
+    border-radius: 6px;
+}
+
+textbox {
+    text-color: @fg;
+    background-color: transparent;
+    padding: 4px;
+    font: "DejaVu Serif 10";
+    markup: true;
+}

@@ -1,0 +1,13 @@
+# Temp files
+*.backup.*
+/tmp/
+
+# System files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# User configs (if any get created)
+local-config.sh
