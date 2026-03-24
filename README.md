@@ -1,16 +1,14 @@
-# 🗡️ Caelestia Keybind Cheatsheet
+# 🎨 Caelestia Keybind Cheatsheet
 
-A **Berserk-themed** keybind overlay for [Caelestia](https://github.com/danth/caelestia) - dynamically styled to match your wallpaper's color scheme.
-
-![Brand of Sacrifice](assets/brand-of-sacrifice.txt)
+A dynamic keybind overlay for [Caelestia](https://github.com/danth/caelestia) - automatically styled to match your wallpaper's color scheme.
 
 ## ✨ Features
 
 - **🎨 Dynamic Color Integration** - Automatically reads and applies colors from Caelestia's Material 3 scheme
-- **⚔️ Berserk Aesthetic** - Dark background, blood-red accents, dramatic worn feel with the Brand of Sacrifice
 - **📋 Comprehensive Keybinds** - Shows all important Hyprland keybinds organized by category
 - **🚀 Easy Installation** - One-command install script
 - **🔄 Auto-Updates** - Follows Caelestia's color scheme changes automatically
+- **🔒 Security Hardened** - Production-ready with comprehensive security audit
 
 ## 📸 Preview
 
@@ -22,7 +20,7 @@ The cheatsheet displays:
 - **Utilities** - Screenshots, Screen recording, Clipboard, Emoji picker
 - **System** - Lock, Session menu, System monitor, Panels
 
-All with **blood-red keybind highlights** and **golden category headers** that adapt to your current wallpaper's color scheme!
+All with dynamic color highlights that adapt to your current wallpaper's color scheme!
 
 ## 📦 Installation
 
@@ -71,14 +69,14 @@ The cheatsheet automatically uses colors from Caelestia's dynamic scheme (`~/.lo
 
 - **Background**: `base` / `surface`
 - **Text**: `onSurface` / `text`
-- **Accents**: `error` (blood red) and `tertiary` (amber/gold)
+- **Accents**: `error` and `tertiary`
 - **Highlights**: `yellow` / `peach`
 
-If you want to customize the theme, edit `themes/berserk.rasi` or the color loading in `keybind-cheatsheet.sh`.
+If you want to customize the theme, edit `themes/caelestia.rasi` or the color loading in `keybind-cheatsheet.sh`.
 
 ### Font
 
-Default font is **DejaVu Serif Bold** for that gothic Berserk feel. Change it in `themes/berserk.rasi`:
+Default font is **DejaVu Serif Bold**. Change it in `themes/caelestia.rasi`:
 
 ```rasi
 font: "Your Preferred Font 11";
@@ -96,12 +94,10 @@ caelestia-keybind-cheatsheet/
 ├── install.sh                  # Installation script
 ├── uninstall.sh                # Uninstallation script
 ├── README.md                   # This file
-├── assets/
-│   └── brand-of-sacrifice.txt  # ASCII Brand of Sacrifice
 ├── scripts/
 │   └── parse-keybinds.sh       # Keybind parser (future use)
 └── themes/
-    └── berserk.rasi            # Rofi theme template
+    └── caelestia.rasi          # Rofi theme template
 ```
 
 ## 🔧 Uninstall
@@ -129,9 +125,11 @@ MIT License - feel free to use, modify, and distribute.
 ## 🙏 Credits
 
 - **Caelestia** by [danth](https://github.com/danth) - The beautiful dynamic theming system this integrates with
-- **Berserk** by Kentaro Miura - Inspiration for the aesthetic
 - **Hyprland** - The compositor that makes this all possible
 
 ---
 
-Made with ⚔️ for the Caelestia community
+**Developed by AIPTO ACH Research Division**  
+*Advanced Computing & Human-AI Collaboration Research*
+
+Open Source | MIT License

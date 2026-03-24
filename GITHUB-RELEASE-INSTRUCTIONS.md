@@ -18,7 +18,7 @@ This guide will help you upload the Caelestia Keybind Cheatsheet to GitHub as a 
 2. Click the **+** icon in the top right → **New repository**
 3. Configure repository:
    - **Name:** `caelestia-keybind-cheatsheet`
-   - **Description:** `🗡️ Berserk-themed keybind cheatsheet for Caelestia with dynamic color integration`
+   - **Description:** `🎨 Dynamic keybind cheatsheet for Caelestia with automatic color scheme integration`
    - **Visibility:** ✅ **Public**
    - **Initialize:** ❌ Do NOT initialize with README (we already have one)
    - **License:** ❌ Do NOT add license (we already have MIT)
@@ -65,7 +65,7 @@ git push origin --tags
 3. Click **Create a new release**
 4. Configure release:
    - **Tag:** Select `v1.0.0` (already exists)
-   - **Release title:** `🗡️ v1.0.0 - Initial Secure Release`
+   - **Release title:** `🎨 v1.0.0 - Initial Release`
    - **Description:** Copy content from `.github-release-notes.md` file
 5. Attach release artifacts:
    - Click **Attach binaries**
@@ -87,7 +87,7 @@ cd ~/caelestia-keybind-cheatsheet
 gh release create v1.0.0 \
   ../caelestia-keybind-cheatsheet-v1.0.0.tar.gz \
   ../caelestia-keybind-cheatsheet-v1.0.0.zip \
-  --title "🗡️ v1.0.0 - Initial Secure Release" \
+  --title "🎨 v1.0.0 - Initial Release" \
   --notes-file .github-release-notes.md
 ```
 
@@ -222,22 +222,23 @@ tar -tzf ../caelestia-keybind-cheatsheet-v1.0.0.tar.gz | head -20
 ### Share on:
 1. **Caelestia Community** - Tag @danth and Caelestia users
 2. **r/hyprland** - Reddit community
-3. **r/unixporn** - Show off the Berserk theme
+3. **r/unixporn** - Show off the dynamic theming
 4. **Hyprland Discord** - Share in appropriate channels
 5. **Twitter/X** - Use hashtags: #Hyprland #Wayland #Linux
 
 ### Sample Announcement:
 
 ```
-🗡️ Just released Caelestia Keybind Cheatsheet v1.0.0!
+🎨 Just released Caelestia Keybind Cheatsheet v1.0.0!
 
-A Berserk-themed keybind overlay for Caelestia with:
-✨ Dynamic color integration
+A dynamic keybind overlay for Caelestia with:
+✨ Automatic color scheme integration
 🔒 Security hardened (full audit passed)
 📋 Comprehensive keybind display
 🚀 One-command installation
 
-GitHub: https://github.com/YOUR-USERNAME/caelestia-keybind-cheatsheet
+Developed by AIPTO ACH Research Division
+GitHub: https://github.com/geo2x/caelestia-keybind-cheatsheet
 
 #Hyprland #Caelestia #Wayland #OpenSource
 ```
@@ -293,4 +294,7 @@ git pull origin main
 
 **🎉 Congratulations! Your secure, open-source project is now live on GitHub!**
 
-Made with ⚔️ for the Caelestia community
+**Developed by AIPTO ACH Research Division**  
+*Advanced Computing & Human-AI Collaboration Research*
+
+Open Source | MIT License

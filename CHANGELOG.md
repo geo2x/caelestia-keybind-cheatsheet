@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 - Initial release of Caelestia Keybind Cheatsheet
-- Berserk-themed keybind overlay for Caelestia
+- Dynamic keybind overlay for Caelestia with automatic color scheme integration
 - Dynamic color integration with Caelestia's Material 3 scheme
 - Comprehensive keybind display organized by category
 - Easy installation and uninstallation scripts

@@ -1,6 +1,6 @@
 #!/bin/bash
-# Caelestia Keybind Cheatsheet - Proper rofi list version
-# Shows keybinds in a selectable list with Berserk theme
+# Caelestia Keybind Cheatsheet
+# Shows keybinds in a selectable list with dynamic color integration
 
 set -euo pipefail
 
