@@ -30,4 +30,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - CONTRIBUTING.md with security-focused development guidelines
 - Inline code documentation
 
-[1.0.0]: https://github.com/YOUR-USERNAME/caelestia-keybind-cheatsheet/releases/tag/v1.0.0
+[1.0.0]: https://github.com/geo2x/caelestia-keybind-cheatsheet/releases/tag/v1.0.0

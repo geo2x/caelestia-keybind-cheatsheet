@@ -42,7 +42,7 @@ sudo pacman -S rofi jq
 1. Clone this repository:
 ```bash
 cd ~
-git clone https://github.com/YOUR-USERNAME/caelestia-keybind-cheatsheet.git
+git clone https://github.com/geo2x/caelestia-keybind-cheatsheet.git
 ```
 
 2. Run the installation script:
