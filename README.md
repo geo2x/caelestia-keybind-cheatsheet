@@ -1,82 +1,76 @@
-# 🎨 Caelestia Keybind Cheatsheet
+# Caelestia Keybind Cheatsheet
 
-A dynamic keybind overlay for [Caelestia](https://github.com/danth/caelestia) - automatically styled to match your wallpaper's color scheme.
+A keybind overlay for [Caelestia](https://github.com/danth/caelestia) that styles
+itself to match your wallpaper's color scheme.
 
-## ✨ Features
+## Features
 
-- **🎨 Dynamic Color Integration** - Automatically reads and applies colors from Caelestia's Material 3 scheme
-- **📋 Comprehensive Keybinds** - Shows all important Hyprland keybinds organized by category
-- **🚀 Easy Installation** - One-command install script
-- **🔄 Auto-Updates** - Follows Caelestia's color scheme changes automatically
-- **🔒 Security Hardened** - Production-ready with comprehensive security audit
+- Reads colors from Caelestia's Material 3 scheme and applies them to the overlay.
+- Lists the Hyprland keybinds, grouped by category.
+- Installs with a single script.
+- Follows Caelestia's color scheme when it changes.
 
-## 📸 Preview
+## What it shows
 
-The cheatsheet displays:
-- **Apps** - Terminal, Browser, Editor, File Explorer, etc.
-- **Windows** - Close, Fullscreen, Pin, Move, Resize, Float
-- **Workspaces** - Switch, Move windows, Navigate
-- **Media** - Play/Pause, Volume, Brightness controls
-- **Utilities** - Screenshots, Screen recording, Clipboard, Emoji picker
-- **System** - Lock, Session menu, System monitor, Panels
+- Apps: terminal, browser, editor, file explorer.
+- Windows: close, fullscreen, pin, move, resize, float.
+- Workspaces: switch, move windows, navigate.
+- Media: play and pause, volume, brightness.
+- Utilities: screenshots, screen recording, clipboard, emoji picker.
+- System: lock, session menu, system monitor, panels.
 
-All with dynamic color highlights that adapt to your current wallpaper's color scheme!
+Colors adapt to the current wallpaper's scheme.
 
-## 📦 Installation
+## Installation
 
 ### Prerequisites
 
-- [Caelestia](https://github.com/danth/caelestia) installed and configured
-- `rofi` (rofi-wayland recommended)
-- `jq` (JSON processor)
+- [Caelestia](https://github.com/danth/caelestia), installed and configured.
+- `rofi` (rofi-wayland recommended).
+- `jq`.
 
 On Arch Linux:
+
 ```bash
 sudo pacman -S rofi jq
 ```
 
 ### Install
 
-1. Clone this repository:
 ```bash
 cd ~
 git clone https://github.com/geo2x/caelestia-keybind-cheatsheet.git
-```
-
-2. Run the installation script:
-```bash
 cd caelestia-keybind-cheatsheet
 chmod +x install.sh
 ./install.sh
 ```
 
-3. That's it! The installer will:
-   - Copy files to `~/.config/caelestia/keybind-cheatsheet/`
-   - Add the keybind to `~/.config/caelestia/hypr-user.conf`
-   - Reload your Hyprland configuration
+The installer copies the files to `~/.config/caelestia/keybind-cheatsheet/`, adds
+the keybind to `~/.config/caelestia/hypr-user.conf`, and reloads Hyprland.
 
-## 🎮 Usage
+## Usage
 
-Press **`Super + /`** (the **?** key) to show the cheatsheet.
+Press `Super + /` to show the cheatsheet. Press `Escape` or `Super + /` again to
+dismiss it.
 
-Press **`Escape`** or **`Super + /`** again to dismiss it.
-
-## 🎨 Customization
+## Customization
 
 ### Colors
 
-The cheatsheet automatically uses colors from Caelestia's dynamic scheme (`~/.local/state/caelestia/scheme.json`):
+The overlay reads Caelestia's scheme from
+`~/.local/state/caelestia/scheme.json`:
 
-- **Background**: `base` / `surface`
-- **Text**: `onSurface` / `text`
-- **Accents**: `error` and `tertiary`
-- **Highlights**: `yellow` / `peach`
+- Background: `base` / `surface`
+- Text: `onSurface` / `text`
+- Accents: `error` and `tertiary`
+- Highlights: `yellow` / `peach`
 
-If you want to customize the theme, edit `themes/caelestia.rasi` or the color loading in `keybind-cheatsheet.sh`.
+To change the theme, edit `themes/caelestia.rasi` or the color loading in
+`keybind-cheatsheet.sh`.
 
 ### Font
 
-Default font is **DejaVu Serif Bold**. Change it in `themes/caelestia.rasi`:
+The default is DejaVu Serif Bold. Change it in `themes/caelestia.rasi`:
 
 ```rasi
 font: "Your Preferred Font 11";
@@ -84,23 +78,23 @@ font: "Your Preferred Font 11";
 
 ### Content
 
-To modify the displayed keybinds, edit the `generate_content()` function in `keybind-cheatsheet.sh`.
+Edit the `generate_content()` function in `keybind-cheatsheet.sh` to change the
+keybinds shown.
 
-## 🗂️ File Structure
+## File structure
 
 ```
 caelestia-keybind-cheatsheet/
-├── keybind-cheatsheet.sh       # Main display script
-├── install.sh                  # Installation script
-├── uninstall.sh                # Uninstallation script
-├── README.md                   # This file
+├── keybind-cheatsheet.sh       # main display script
+├── install.sh                  # install script
+├── uninstall.sh                # uninstall script
 ├── scripts/
-│   └── parse-keybinds.sh       # Keybind parser (future use)
+│   └── parse-keybinds.sh       # keybind parser
 └── themes/
-    └── caelestia.rasi          # Rofi theme template
+    └── caelestia.rasi          # rofi theme template
 ```
 
-## 🔧 Uninstall
+## Uninstall
 
 ```bash
 cd ~/caelestia-keybind-cheatsheet
@@ -108,28 +102,17 @@ chmod +x uninstall.sh
 ./uninstall.sh
 ```
 
-This removes all installed files and the keybind from your config.
+This removes the installed files and the keybind from your config.
 
-## 🤝 Contributing
+## Contributing
 
-Contributions are welcome! Feel free to:
-- Report bugs
-- Suggest features
-- Submit pull requests
-- Share your custom themes
+Bug reports, feature suggestions, pull requests, and custom themes are welcome.
 
-## 📜 License
+## Credits
 
-MIT License - feel free to use, modify, and distribute.
+- [Caelestia](https://github.com/danth/caelestia) by danth, the dynamic theming system this integrates with.
+- [Hyprland](https://hyprland.org), the compositor.
 
-## 🙏 Credits
+## License
 
-- **Caelestia** by [danth](https://github.com/danth) - The beautiful dynamic theming system this integrates with
-- **Hyprland** - The compositor that makes this all possible
-
----
-
-**Developed by AIPTO ACH Research Division**  
-*Advanced Computing & Human-AI Collaboration Research*
-
-Open Source | MIT License
+MIT. Copyright (c) 2026 [geo2x](https://github.com/geo2x).
